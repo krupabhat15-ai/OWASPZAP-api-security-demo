@@ -21,6 +21,7 @@ jobs:
           target: 'http://localhost:8000/openapi.json'
           format: openapi
           allow_issue_writing: false
+          artifact_name: 'zap-scan-internal'
 
       - name: Upload ZAP HTML Report
         if: always()
@@ -28,3 +29,5 @@ jobs:
         with:
           name: zap-api-report
           path: report_html.html
+
+
